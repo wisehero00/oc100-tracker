@@ -315,6 +315,8 @@ document.getElementById('calBody').addEventListener('click', e => {
   cur = Number(c.dataset.day);
   document.getElementById('calOv').classList.remove('on');
   render();
+  window.scrollTo(0, 0);
+  setTimeout(() => window.scrollTo(0, 0), 60);
 });
 
 function summaryText(){
