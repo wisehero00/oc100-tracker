@@ -351,7 +351,9 @@ function calRender(){
   document.getElementById('calBody').innerHTML = h;
 }
 
+if('scrollRestoration' in history) history.scrollRestoration = 'manual';
 (async function boot(){
+  window.scrollTo(0, 0);
   const { data } = await sb.auth.getSession();
   if(data && data.session){ await enterApp(data.session.user); }
   else { document.getElementById('auth').style.display = 'flex'; }
