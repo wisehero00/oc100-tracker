@@ -116,7 +116,7 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-syst
   <div class="foot"><span id="who"></span><button class="linkbtn" id="logout">로그아웃</button></div>
 </div>
 
-<div class="cal-ov" id="calOv"><div class="cal-sheet">
+<div class="cal-ov on" id="calOv"><div class="cal-sheet">
   <div class="cal-head"><b>달성도 캘린더</b><button class="cal-close" id="calClose">닫기</button></div>
   <div id="calBody"></div>
   <button id="guestLogin" style="display:none;width:100%;height:48px;margin-top:14px;border-radius:12px;border:1px solid var(--brand);background:var(--brand);color:#fff;font:inherit;font-size:16px;cursor:pointer">로그인하고 훈련 체크하기</button>
@@ -246,7 +246,6 @@ async function enterApp(user){
   document.getElementById('auth').style.display = 'none';
   document.getElementById('calClose').style.display = '';
   document.getElementById('guestLogin').style.display = 'none';
-  document.getElementById('app').style.display = 'block';
   const name = (user.user_metadata && user.user_metadata.username) || (user.email || '').split('@')[0];
   document.getElementById('who').textContent = name + ' 님으로 로그인 중';
   await loadProgram();
@@ -254,7 +253,9 @@ async function enterApp(user){
   cur = todayNum();
   render();
   calRender();
+  document.getElementById('app').style.display = 'block';
   document.getElementById('calOv').classList.add('on');
+  window.scrollTo(0, 0);
 }
 
 async function toEmail(id){
