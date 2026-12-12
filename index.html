@@ -4,6 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>오픈케어 100일 트래커</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#0f766e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
 <style>
 :root{--ink:#1c2230;--sub:#6b7280;--line:#e5e7eb;--bg:#f5f6f8;--brand:#0f766e;--ok:#16a34a}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -370,6 +376,7 @@ function calRender(){
 }
 
 if('scrollRestoration' in history) history.scrollRestoration = 'manual';
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catch(() => {}); }
 (async function boot(){
   window.scrollTo(0, 0);
   const { data } = await sb.auth.getSession();
