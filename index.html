@@ -154,12 +154,21 @@ try{ tmOn = localStorage.getItem('oc100-tm') === '1'; }catch(e){}
 function toTreadmill(text){
   if(!text) return text;
   let dist = 1;
-  return String(text).replace(/(\d+(?:\.\d+)?)\s*(km|m)\b|(\d{1,2}):(\d{2})/g, (tok, dn, unit, mm, ss) => {
-    if(dn){ dist = unit === 'km' ? Number(dn) : Number(dn) / 1000; return tok; }
-    const minutes = Number(mm) + Number(ss) / 60;
+  const re = /(\d+(?:\.\d+)?)\s*(km|m)\b([^\d+()×,·→~]{0,15}?)(\d+(?:\.\d+)?)\s*초|(\d+(?:\.\d+)?)\s*(km|m)\b|(\d{1,2}):(\d{2})/g;
+  return String(text).replace(re, (tok, g1, g2, g3, g4, g5, g6, g7, g8) => {
+    if(g1 !== undefined){
+      dist = g2 === 'km' ? Number(g1) : Number(g1) / 1000;
+      const secs = Number(g4);
+      if(!secs || !dist) return tok;
+      return tok + ' \u2192 ' + (dist / (secs / 3600)).toFixed(1) + ' km/h';
+    }
+    if(g5 !== undefined){
+      dist = g6 === 'km' ? Number(g5) : Number(g5) / 1000;
+      return tok;
+    }
+    const minutes = Number(g7) + Number(g8) / 60;
     if(!minutes) return tok;
-    const kmh = dist / minutes * 60;
-    return tok + ' → ' + kmh.toFixed(1) + ' km/h';
+    return tok + ' \u2192 ' + (dist / minutes * 60).toFixed(1) + ' km/h';
   });
 }
 
