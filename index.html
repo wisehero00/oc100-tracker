@@ -81,7 +81,7 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-syst
   <form class="authcard" id="authForm">
     <h2>오픈케어 100일 트래커</h2>
     <p>처음이면 아이디와 비밀번호를 정해서 가입하세요. 기록은 아이디별로 따로 저장돼요.</p>
-    <label>아이디 (영문 소문자, 숫자, _ 3~20자)
+    <label>아이디 (한글, 영문, 숫자, _ 2~20자)
       <input id="uid" autocomplete="username" autocapitalize="none" spellcheck="false" required>
     </label>
     <label>비밀번호 (6자 이상)
@@ -251,14 +251,19 @@ async function enterApp(user){
   render();
 }
 
-function toEmail(id){ return id + '@oc100.app'; }
+async function toEmail(id){
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(id));
+  const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+  return 'u' + hex.slice(0, 40) + '@oc100.app';
+}
 async function doAuth(mode){
-  const id = document.getElementById('uid').value.trim().toLowerCase();
+  const id = document.getElementById('uid').value.trim().normalize('NFC').toLowerCase();
   const pw = document.getElementById('pw').value;
-  if(!/^[a-z0-9_]{3,20}$/.test(id)) return authMsg('아이디는 영문 소문자, 숫자, _ 로 3~20자로 입력해 주세요.');
+  const len = Array.from(id).length;
+  if(len < 2 || len > 20 || !/^[\p{L}\p{N}_]+$/u.test(id)) return authMsg('아이디는 한글, 영문, 숫자, _ 로 2~20자로 입력해 주세요.');
   if(pw.length < 6) return authMsg('비밀번호는 6자 이상이어야 해요.');
   authMsg('처리 중...');
-  const email = toEmail(id);
+  const email = await toEmail(id);
   let res;
   if(mode === 'signup') res = await sb.auth.signUp({ email, password: pw, options: { data: { username: id } } });
   else res = await sb.auth.signInWithPassword({ email, password: pw });
