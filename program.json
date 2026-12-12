@@ -1,0 +1,436 @@
+{
+  "program": "오픈케어 100일 프로젝트 시즌22 (2027 서울마라톤 대비)",
+  "source": {
+    "band": "https://www.band.us/band/105296842/post",
+    "cafe": "https://cafe.naver.com/teamfca",
+    "kakao": "http://pf.kakao.com/_dTxjxfd"
+  },
+  "startDate": "2026-12-11",
+  "totalDays": 100,
+  "updatedAt": "2026-12-12T09:00:00+09:00",
+  "days": [
+    {
+      "day": 1,
+      "title": "1일 차. 금요일",
+      "tag": "",
+      "stars": "",
+      "items": [
+        {
+          "id": "d1-1",
+          "group": "러닝 전 보강운동",
+          "title": "상체 스트레칭",
+          "detail": "기상 후 또는 훈련 전 실시하면 호흡 근육이 부드러워져서 숨쉬기가 수월해집니다.",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/x1KEcmqnhcw"
+            }
+          ],
+          "load": 1
+        },
+        {
+          "id": "d1-2",
+          "group": "러닝 전 보강운동",
+          "title": "1. 바디 모빌리티B",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/W5x0sVr8H3s"
+            }
+          ],
+          "load": 2
+        },
+        {
+          "id": "d1-3",
+          "group": "본 훈련",
+          "title": "2. 에어로빅 러닝 60분 (B레벨)",
+          "detail": "최대심박의 70~75% (Zone 2). 숨이 살짝 차지만 옆 사람과 대화가 가능한 페이스로 달립니다.",
+          "steps": [
+            "4분 · 1km 7:00 (체온 상승)",
+            "3분씩 · 1km 6:30 → 6:25 → 6:20 → 6:15 → 6:10 → 6:05 → 6:00 → 5:55 → 5:50 → 5:45 → 5:40 → 5:35 (각 3분)",
+            "20분 · 1km 5:30"
+          ],
+          "links": [
+            {
+              "label": "가이드 카페",
+              "url": "https://cafe.naver.com/teamfca/114672"
+            }
+          ],
+          "load": 10
+        },
+        {
+          "id": "d1-4",
+          "group": "본 훈련 후",
+          "title": "3. 정적 스트레칭",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://cafe.naver.com/teamfca/114672"
+            }
+          ],
+          "load": 1
+        },
+        {
+          "id": "d1-5",
+          "group": "취침 전 보강운동",
+          "title": "뉴 하복근 보강",
+          "detail": "후 허벅지 앞·골반 앞쪽이 뭉치면 마사지 10~15분.",
+          "steps": [
+            "(100회 + 휴식 30~60초) × 5 round"
+          ],
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/s63qUX4MhP0"
+            }
+          ],
+          "load": 3
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "2일 차. 토요일",
+      "tag": "",
+      "stars": "★★★★",
+      "items": [
+        {
+          "id": "d2-1",
+          "group": "러닝 전 보강운동",
+          "title": "상체 스트레칭",
+          "detail": "기상 후 또는 훈련 전 실시하면 호흡 근육이 부드러워져서 숨쉬기가 수월해집니다.",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/x1KEcmqnhcw"
+            }
+          ],
+          "load": 1
+        },
+        {
+          "id": "d2-2",
+          "group": "러닝 전 보강운동",
+          "title": "1. 스탠딩 레그레이즈업",
+          "detail": "무릎 3~7도 굽힘, 발목 힘 빼기, 골반 움직임에 집중. 추우면 실내에서 해도 됩니다. 이후 허벅지·골반 앞 마사지 최소 15분.",
+          "steps": [
+            "(200회 + 휴식 1분 + 300회) = 총 500회",
+            "어려우면 (100회 + 휴식 30초) × 5 round"
+          ],
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/pandJZTCMhg"
+            }
+          ],
+          "load": 3
+        },
+        {
+          "id": "d2-3",
+          "group": "본 훈련",
+          "title": "2. 워밍업 러닝 15분",
+          "detail": "체온 상승이 목적. 강한 자극이나 숨참이 없을 때만 페이스를 올립니다.",
+          "steps": [
+            "1km 7:00으로 출발 → 점진적으로 올려 6:00까지",
+            "휴식 5분"
+          ],
+          "load": 2
+        },
+        {
+          "id": "d2-4",
+          "group": "본 훈련",
+          "title": "3. Main 지구력 스피드 400m (75%)",
+          "detail": "400m 트랙 권장(100m 구간마다 체크). 트레드밀이면 페이스 차트의 해당 시속으로 달립니다. 중간 휴식은 제자리에서 합니다.",
+          "steps": [
+            "((메인 400m 1:56 + 조깅 400m 2:20) × 5 round)",
+            "휴식 3분",
+            "((메인 400m + 조깅 400m) × 4 round)"
+          ],
+          "links": [
+            {
+              "label": "트랙 훈련 설명",
+              "url": "https://cafe.naver.com/teamfca/117142"
+            },
+            {
+              "label": "페이스 차트",
+              "url": "https://cafe.naver.com/teamfca/123907"
+            }
+          ],
+          "load": 6
+        },
+        {
+          "id": "d2-5",
+          "group": "본 훈련",
+          "title": "4. 러닝 10분",
+          "steps": [
+            "1km 페이스 6:00 ~ 7:00"
+          ],
+          "load": 3
+        },
+        {
+          "id": "d2-6",
+          "group": "본 훈련 후",
+          "title": "5. 정적 스트레칭",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://cafe.naver.com/teamfca/114672"
+            }
+          ],
+          "load": 1
+        },
+        {
+          "id": "d2-7",
+          "group": "취침 전 보강운동",
+          "title": "싯팅 업스트록",
+          "detail": "영상 횟수에 맞춰 고관절 움직임을 극대화합니다.",
+          "steps": [
+            "(50회 한 발 기준 + round 휴식 없음) × 5 round"
+          ],
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/HdzwLDFzJXo"
+            }
+          ],
+          "load": 2
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "3일 차. 일요일",
+      "tag": "오픈케어 공식훈련",
+      "stars": "★★★★★",
+      "items": [
+        {
+          "id": "d3-1",
+          "group": "러닝 전 보강운동",
+          "title": "상체 스트레칭",
+          "detail": "기상 후 또는 훈련 전 실시하면 호흡 근육이 부드러워져서 숨쉬기가 수월해집니다.",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/x1KEcmqnhcw"
+            }
+          ],
+          "load": 1
+        },
+        {
+          "id": "d3-2",
+          "group": "러닝 전 보강운동",
+          "title": "1. 바디 모빌리티B",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/W5x0sVr8H3s"
+            }
+          ],
+          "load": 2
+        },
+        {
+          "id": "d3-3",
+          "group": "본 훈련",
+          "title": "2. 워밍업 러닝 17분",
+          "detail": "체온 상승이 목적. 가볍게 달립니다.",
+          "steps": [
+            "1km 7:00으로 출발 → 점진적으로 올려 5:00까지",
+            "휴식 1분"
+          ],
+          "load": 2
+        },
+        {
+          "id": "d3-4",
+          "group": "본 훈련",
+          "title": "3. 100m 전력 질주 + 조깅",
+          "detail": "100m 조깅은 걷는 속도로 60초 동안 달립니다.",
+          "steps": [
+            "(100m 전력 28.5초 + 100m 조깅 60초) × 3 round",
+            "휴식 7분"
+          ],
+          "load": 3
+        },
+        {
+          "id": "d3-5",
+          "group": "본 훈련",
+          "title": "4. Main 1000m (75~80%)",
+          "detail": "400m 구간 페이스 1:54 기준. 호흡이 살짝 거칠어지는 강도.",
+          "steps": [
+            "((1000m + 휴식 80초) × 5 round)",
+            "휴식 3분 (제자리)",
+            "((1000m + 휴식 80초) × 4 round)"
+          ],
+          "load": 8
+        },
+        {
+          "id": "d3-6",
+          "group": "본 훈련 후",
+          "title": "5. 쿨다운 러닝 5분",
+          "steps": [
+            "1km 페이스 9:00 ~ 10:00"
+          ],
+          "load": 1
+        },
+        {
+          "id": "d3-7",
+          "group": "본 훈련 후",
+          "title": "6. 정적 스트레칭",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://cafe.naver.com/teamfca/114672"
+            }
+          ],
+          "load": 1
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "4일 차. 월요일",
+      "tag": "",
+      "stars": "",
+      "items": [
+        {
+          "id": "d4-1",
+          "group": "러닝 전 보강운동",
+          "title": "상체 스트레칭",
+          "detail": "기상 후 또는 훈련 전 실시하면 호흡 근육이 부드러워져서 숨쉬기가 수월해집니다.",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/x1KEcmqnhcw"
+            }
+          ],
+          "load": 1
+        },
+        {
+          "id": "d4-2",
+          "group": "러닝 전 보강운동",
+          "title": "1. 바디 모빌리티A",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/P3qkRK9RUWw"
+            }
+          ],
+          "load": 2
+        },
+        {
+          "id": "d4-3",
+          "group": "본 훈련",
+          "title": "2. 에어로빅 러닝 60분 (C레벨)",
+          "detail": "최대심박의 70~75% (Zone 2). 옆 사람과 대화가 가능한 페이스.",
+          "steps": [
+            "5분 · 1km 7:00 (체온 상승)",
+            "5분씩 · 6:25 → 6:20 → 6:15 → 6:10 → 6:05 → 6:00 → 5:55 (각 5분)",
+            "20분 · 1km 5:50"
+          ],
+          "load": 9
+        },
+        {
+          "id": "d4-4",
+          "group": "본 훈련 후",
+          "title": "3. 정적 스트레칭",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://cafe.naver.com/teamfca/114672"
+            }
+          ],
+          "load": 1
+        },
+        {
+          "id": "d4-5",
+          "group": "하루 중 보강운동",
+          "title": "뉴 하복근 보강",
+          "steps": [
+            "(100회 + 휴식 30~60초) × 3 round"
+          ],
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/s63qUX4MhP0"
+            }
+          ],
+          "load": 2
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "5일 차. 화요일",
+      "tag": "",
+      "stars": "★★★★",
+      "items": [
+        {
+          "id": "d5-1",
+          "group": "러닝 전 보강운동",
+          "title": "상체 스트레칭",
+          "detail": "기상 후 또는 훈련 전 실시하면 호흡 근육이 부드러워져서 숨쉬기가 수월해집니다.",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/x1KEcmqnhcw"
+            }
+          ],
+          "load": 1
+        },
+        {
+          "id": "d5-2",
+          "group": "러닝 전 보강운동",
+          "title": "1. 바디 모빌리티A",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://youtu.be/P3qkRK9RUWw"
+            }
+          ],
+          "load": 2
+        },
+        {
+          "id": "d5-3",
+          "group": "본 훈련",
+          "title": "2. 워밍업 러닝 17분",
+          "detail": "체온 상승이 목적. 강한 자극이나 숨참이 없을 때만 페이스를 올립니다.",
+          "steps": [
+            "1km 7:00으로 출발 → 점진적으로 올려 6:00까지",
+            "휴식 5분"
+          ],
+          "load": 2
+        },
+        {
+          "id": "d5-4",
+          "group": "본 훈련",
+          "title": "3. Main 컨디셔닝 (75%)",
+          "detail": "400m 구간 페이스 1:58 기준으로 정해진 거리를 달립니다. 호흡이 살짝 거칠어지는 강도.",
+          "steps": [
+            "((컨디셔닝 600m + 휴식 60초) × 5 round + 휴식 3분) × 2 set"
+          ],
+          "load": 7
+        },
+        {
+          "id": "d5-5",
+          "group": "본 훈련",
+          "title": "4. 러닝 7분",
+          "steps": [
+            "1km 페이스 7:00 ~ 8:00"
+          ],
+          "load": 3
+        },
+        {
+          "id": "d5-6",
+          "group": "본 훈련 후",
+          "title": "5. 정적 스트레칭",
+          "links": [
+            {
+              "label": "영상",
+              "url": "https://cafe.naver.com/teamfca/114672"
+            }
+          ],
+          "load": 1
+        }
+      ]
+    }
+  ],
+  "loadNote": "load는 훈련 강도x시간을 대략 잡은 상대값. 하루 합계를 100%로 환산해 표시."
+}
