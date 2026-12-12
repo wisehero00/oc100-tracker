@@ -160,7 +160,7 @@ function toTreadmill(text){
       dist = g2 === 'km' ? Number(g1) : Number(g1) / 1000;
       const secs = Number(g4);
       if(!secs || !dist) return tok;
-      return tok + ' \u2192 속도 ' + (dist / (secs / 3600)).toFixed(1) + ' km/h';
+      return tok + ' [속도 ' + (dist / (secs / 3600)).toFixed(1) + ' km/h]';
     }
     if(g5 !== undefined){
       dist = g6 === 'km' ? Number(g5) : Number(g5) / 1000;
@@ -168,7 +168,7 @@ function toTreadmill(text){
     }
     const minutes = Number(g7) + Number(g8) / 60;
     if(!minutes) return tok;
-    return tok + ' \u2192 속도 ' + (dist / minutes * 60).toFixed(1) + ' km/h';
+    return tok + ' [속도 ' + (dist / minutes * 60).toFixed(1) + ' km/h]';
   });
 }
 
