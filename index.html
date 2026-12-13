@@ -340,8 +340,23 @@ document.getElementById('tmBtn').onclick = () => {
   try{ localStorage.setItem('oc100-tm', tmOn ? '1' : '0'); }catch(e){}
   render();
 };
-document.getElementById('dTitle').onclick = () => { calRender(); document.getElementById('calOv').classList.add('on'); };
-document.getElementById('calClose').onclick = () => document.getElementById('calOv').classList.remove('on');
+let dayEntry = false;
+function showDayView(){
+  document.getElementById('calOv').classList.remove('on');
+  if(!dayEntry){ history.pushState({ oc: 'day' }, ''); dayEntry = true; }
+  window.scrollTo(0, 0);
+}
+function openCalendar(){
+  calRender();
+  document.getElementById('calOv').classList.add('on');
+  window.scrollTo(0, 0);
+}
+document.getElementById('dTitle').onclick = () => { if(dayEntry){ history.back(); } else { openCalendar(); } };
+document.getElementById('calClose').onclick = () => showDayView();
+window.addEventListener('popstate', () => {
+  dayEntry = false;
+  if(!document.getElementById('calOv').classList.contains('on')){ openCalendar(); }
+});
 document.getElementById('guestLogin').onclick = () => {
   document.getElementById('calOv').classList.remove('on');
   document.getElementById('auth').style.display = 'flex';
@@ -355,7 +370,7 @@ document.getElementById('calBody').addEventListener('click', e => {
     return;
   }
   cur = Number(c.dataset.day);
-  document.getElementById('calOv').classList.remove('on');
+  showDayView();
   render();
   window.scrollTo(0, 0);
   setTimeout(() => window.scrollTo(0, 0), 60);
