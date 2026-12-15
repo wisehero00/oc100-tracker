@@ -466,8 +466,12 @@ if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catc
   var isIOSSafari = isIOS && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
   var deferred = null;
   function show(mode){
-    if(mode === 'android'){
+    if(mode === 'ioschrome'){
+      msg.textContent = '홈 화면 추가는 사파리에서만 가능해요. 사파리로 이 주소를 열어 주세요.';
+      btn.style.display = 'none';
+    } else if(mode === 'android'){
       msg.textContent = '앱처럼 홈 화면에 추가하면 바로 열 수 있어요.';
+      btn.textContent = '홈 화면에 추가';
       btn.style.display = '';
       btn.onclick = function(){
         if(!deferred) return;
@@ -485,11 +489,13 @@ if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catc
   function hide(){ bar.classList.remove('on'); }
   window.addEventListener('beforeinstallprompt', function(e){
     e.preventDefault();
+    if(isIOS) return;
     deferred = e;
     show('android');
   });
   window.addEventListener('appinstalled', hide);
   if(isIOSSafari) show('ios');
+  else if(isIOS) show('ioschrome');
   xBtn.onclick = function(){
     hide();
     try{ sessionStorage.setItem('oc100-addhide', '1'); }catch(e){}
